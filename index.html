@@ -1,22 +1,777 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0908">
+  <title>NOCTURNE — Bar &amp; Restaurant | Fine Dining &amp; Artisanal Mixology</title>
+  <meta name="description" content="NOCTURNE Bar &amp; Restaurant — An immersive contemporary fine dining &amp; artisanal mixology destination. Open Tue–Thu 5 PM–11 PM and Fri–Sat 5 PM–1 AM.">
+  <link rel="canonical" href="https://restaurant-r26t.vercel.app/">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A0A0A'/%3E%3Crect x='4' y='4' width='56' height='56' rx='11' fill='none' stroke='%23D4AF37' stroke-opacity='0.55' stroke-width='1.5'/%3E%3Ctext x='50%25' y='53%25' dominant-baseline='central' text-anchor='middle' font-family='Georgia,serif' font-size='36' font-weight='700' fill='%23D4AF37'%3EN%3C/text%3E%3C/svg%3E">
 
-  <!DOCTYPE html>
-  <html lang="en">
-    <head>
-      
-      <meta charset="UTF-8" />
-      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-      <title>Luxury Bar Restaurant Website</title>
-      <meta name="description" content="Delivers a cinematic, motion-driven website showcasing a luxury bar and restaurant with immersive videos, interactive menus, and seamless reservations." />
-      <meta name="robots" content="noindex, nofollow" />
-      <style>html, body { height: 100%; margin: 0; } #root { height: 100%; }</style>
-      
-    </head>
+  <!-- Open Graph -->
+  <meta property="og:title" content="NOCTURNE — Bar &amp; Restaurant | Fine Dining &amp; Artisanal Mixology">
+  <meta property="og:description" content="Taste the Motion. Feel the Night. Contemporary fine dining, dry-aged cuts, and artisanal mixology in candlelit luxury.">
+  <meta property="og:image" content="https://restaurant-r26t.vercel.app/assets/full/grand-dining-hall.webp">
+  <meta property="og:image:alt" content="Candlelit Grand Dining Hall at NOCTURNE Bar &amp; Restaurant">
+  <meta property="og:type" content="restaurant.restaurant">
+  <meta property="og:url" content="https://restaurant-r26t.vercel.app/">
+  <meta property="og:site_name" content="NOCTURNE Bar &amp; Restaurant">
 
-    <body>
-      
-      <div id="root"></div>
-      <script type="module" src="/src/main.tsx"></script>
-      
-    </body>
-  </html>
-  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="NOCTURNE — Bar &amp; Restaurant | Fine Dining &amp; Artisanal Mixology">
+  <meta name="twitter:description" content="Taste the Motion. Feel the Night. Contemporary fine dining, dry-aged cuts, and artisanal mixology.">
+  <meta name="twitter:image" content="https://restaurant-r26t.vercel.app/assets/full/grand-dining-hall.webp">
+
+  <!-- Fonts & Critical Asset Preloads -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600;700&display=swap">
+  <link rel="preload" as="image" href="assets/full/seared-scallops.webp" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "NOCTURNE Bar & Restaurant",
+    "description": "An immersive dining experience where culinary artistry meets atmospheric elegance.",
+    "servesCuisine": "Contemporary Fine Dining & Artisanal Mixology",
+    "priceRange": "₹₹",
+    "url": "https://restaurant-r26t.vercel.app/",
+    "image": "https://restaurant-r26t.vercel.app/assets/full/grand-dining-hall.webp",
+    "telephone": "+1 (555) 123-4567",
+    "email": "reservations@nocturne.com",
+    "acceptsReservations": true,
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "123 Nightfall Avenue, Downtown District",
+      "addressLocality": "Metropolis",
+      "addressRegion": "ST",
+      "postalCode": "12345"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Tuesday", "Wednesday", "Thursday"],
+        "opens": "17:00",
+        "closes": "23:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Friday", "Saturday"],
+        "opens": "17:00",
+        "closes": "01:00"
+      }
+    ],
+    "potentialAction": {
+      "@type": "ReserveAction",
+      "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://restaurant-r26t.vercel.app/#booking",
+        "actionPlatform": [
+          "http://schema.org/DesktopWebPlatform",
+          "http://schema.org/MobileWebPlatform"
+        ]
+      },
+      "result": {
+        "@type": "FoodEstablishmentReservation",
+        "name": "Table Reservation at NOCTURNE"
+      }
+    },
+    "hasMenu": {
+      "@type": "Menu",
+      "name": "NOCTURNE Evening Menu",
+      "inLanguage": "en",
+      "hasMenuSection": [
+        {
+          "@type": "MenuSection",
+          "name": "Appetizers",
+          "description": "First Impressions",
+          "hasMenuItem": [
+            {
+              "@type": "MenuItem",
+              "name": "Seared Scallops",
+              "description": "Pan-seared scallops with truffle beurre blanc, microgreens.",
+              "image": "https://restaurant-r26t.vercel.app/assets/full/seared-scallops.webp",
+              "offers": { "@type": "Offer", "price": "2250", "priceCurrency": "INR" }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Wagyu Tartare",
+              "description": "Hand-cut wagyu, quail egg, crispy shallots, black garlic aioli.",
+              "image": "https://restaurant-r26t.vercel.app/assets/full/wagyu-tartare.webp",
+              "offers": { "@type": "Offer", "price": "2650", "priceCurrency": "INR" }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Burrata & Heirloom Tomato",
+              "description": "Creamy burrata, heirloom tomatoes, aged balsamic, basil oil.",
+              "image": "https://restaurant-r26t.vercel.app/assets/full/burrata-tomato.webp",
+              "suitableForDiet": "https://schema.org/VegetarianDiet",
+              "offers": { "@type": "Offer", "price": "1850", "priceCurrency": "INR" }
+            }
+          ]
+        },
+        {
+          "@type": "MenuSection",
+          "name": "Mains & Grill",
+          "description": "Open Hearth & Sea",
+          "hasMenuItem": [
+            {
+              "@type": "MenuItem",
+              "name": "Ribeye 14oz",
+              "description": "Dry-aged ribeye, roasted bone marrow, charred broccolini.",
+              "image": "https://restaurant-r26t.vercel.app/assets/full/ribeye-14oz.webp",
+              "offers": { "@type": "Offer", "price": "4950", "priceCurrency": "INR" }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Chilean Sea Bass",
+              "description": "Miso-glazed sea bass, forbidden rice, yuzu beurre blanc.",
+              "image": "https://restaurant-r26t.vercel.app/assets/full/chilean-sea-bass.webp",
+              "offers": { "@type": "Offer", "price": "4250", "priceCurrency": "INR" }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Duck Confit",
+              "description": "Slow-cooked duck leg, cherry reduction, creamy polenta.",
+              "image": "https://restaurant-r26t.vercel.app/assets/full/duck-confit.webp",
+              "offers": { "@type": "Offer", "price": "3650", "priceCurrency": "INR" }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Executive Grand Feast",
+              "description": "Multi-course curated tasting menu with sommelier wine pairings.",
+              "image": "https://restaurant-r26t.vercel.app/assets/full/grand-feast.webp",
+              "offers": { "@type": "Offer", "price": "6800", "priceCurrency": "INR" }
+            }
+          ]
+        },
+        {
+          "@type": "MenuSection",
+          "name": "Artisanal Cocktails",
+          "description": "Nocturne Mixology",
+          "hasMenuItem": [
+            {
+              "@type": "MenuItem",
+              "name": "Midnight Manhattan",
+              "description": "Rye whiskey, sweet vermouth, black walnut bitters, luxardo cherry.",
+              "image": "https://restaurant-r26t.vercel.app/assets/full/midnight-manhattan.webp",
+              "offers": { "@type": "Offer", "price": "1450", "priceCurrency": "INR" }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Golden Hour",
+              "description": "Aged rum, saffron syrup, fresh citrus, gold leaf.",
+              "image": "https://restaurant-r26t.vercel.app/assets/full/golden-hour.webp",
+              "offers": { "@type": "Offer", "price": "1650", "priceCurrency": "INR" }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Crimson Smoke",
+              "description": "Mezcal, hibiscus, lime, smoked salt rim.",
+              "image": "https://restaurant-r26t.vercel.app/assets/full/crimson-smoke.webp",
+              "offers": { "@type": "Offer", "price": "1550", "priceCurrency": "INR" }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Royal Botanical Elixir",
+              "description": "Artisanal gin, elderflower, gold leaf flakes, botanical foam.",
+              "image": "https://restaurant-r26t.vercel.app/assets/full/royal-botanical.webp",
+              "offers": { "@type": "Offer", "price": "1750", "priceCurrency": "INR" }
+            }
+          ]
+        },
+        {
+          "@type": "MenuSection",
+          "name": "Sommelier & Tasting",
+          "description": "Cellar & Reserve Spirits",
+          "hasMenuItem": [
+            {
+              "@type": "MenuItem",
+              "name": "Nocturne Old Fashioned",
+              "description": "Small-batch bourbon, smoked demerara, orange oils, charred cedar.",
+              "image": "https://restaurant-r26t.vercel.app/assets/full/nocturne-haven.webp",
+              "offers": { "@type": "Offer", "price": "1600", "priceCurrency": "INR" }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Saffron Negroni",
+              "description": "Botanical gin, bitter aperitivo, saffron-infused sweet vermouth, flamed peel.",
+              "image": "https://restaurant-r26t.vercel.app/assets/full/golden-hour.webp",
+              "offers": { "@type": "Offer", "price": "1650", "priceCurrency": "INR" }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Velvet Espresso Martini",
+              "description": "Cold-brew concentrate, dark cacao liqueur, vanilla vodka, micro-foam.",
+              "image": "https://restaurant-r26t.vercel.app/assets/full/crimson-smoke.webp",
+              "offers": { "@type": "Offer", "price": "1500", "priceCurrency": "INR" }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Sommelier Reserve Flight",
+              "description": "Three curated 75ml cellar pours from Grand Cru and reserve vintages.",
+              "image": "https://restaurant-r26t.vercel.app/assets/full/sommelier-cellar.webp",
+              "offers": { "@type": "Offer", "price": "2950", "priceCurrency": "INR" }
+            }
+          ]
+        },
+        {
+          "@type": "MenuSection",
+          "name": "Patisserie & Desserts",
+          "description": "Final Act",
+          "hasMenuItem": [
+            {
+              "@type": "MenuItem",
+              "name": "Chocolate Decadence",
+              "description": "70% dark chocolate torte, raspberry coulis, vanilla gelato.",
+              "image": "https://restaurant-r26t.vercel.app/assets/full/chocolate-decadence.webp",
+              "suitableForDiet": "https://schema.org/VegetarianDiet",
+              "offers": { "@type": "Offer", "price": "1650", "priceCurrency": "INR" }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Crème Brûlée",
+              "description": "Classic vanilla bean custard, caramelized sugar, fresh berries.",
+              "image": "https://restaurant-r26t.vercel.app/assets/full/creme-brulee.webp",
+              "suitableForDiet": "https://schema.org/VegetarianDiet",
+              "offers": { "@type": "Offer", "price": "1650", "priceCurrency": "INR" }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Artisanal Dessert Symphony",
+              "description": "Handcrafted patisserie selection with wild berry reduction.",
+              "image": "https://restaurant-r26t.vercel.app/assets/full/dessert-symphony.webp",
+              "suitableForDiet": "https://schema.org/VegetarianDiet",
+              "offers": { "@type": "Offer", "price": "1950", "priceCurrency": "INR" }
+            }
+          ]
+        }
+      ]
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Minimal Luxury Header -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="#hero-table" class="brand-logo" aria-label="NOCTURNE Bar &amp; Restaurant — Back to top">
+        <span class="brand-wordmark">NOCTURNE</span>
+        <span class="brand-subtitle">BAR &amp; RESTAURANT</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#hero-table" class="nav-link">Table</a>
+        <a href="#build-table" class="nav-link">Set Table</a>
+        <a href="#kitchen" class="nav-link">Kitchen</a>
+        <a href="#dining" class="nav-link">Spaces</a>
+        <a href="#drinks" class="nav-link">Cocktails</a>
+        <a href="#menu-book" class="nav-link">Menu</a>
+        <a href="#nights" class="nav-link">Nights</a>
+        <a href="#booking" class="nav-link nav-cta">Reserve</a>
+      </nav>
+
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open navigation menu">
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true" hidden>
+      <div class="mobile-drawer-inner">
+        <div class="mobile-drawer-top">
+          <span class="brand-wordmark">NOCTURNE</span>
+          <button type="button" class="mobile-drawer-close" id="mobile-drawer-close" aria-label="Close navigation menu">&times;</button>
+        </div>
+        <nav class="mobile-nav" aria-label="Mobile navigation">
+          <a href="#hero-table" class="mobile-nav-link">Table</a>
+          <a href="#build-table" class="mobile-nav-link">Set Table</a>
+          <a href="#kitchen" class="mobile-nav-link">Kitchen</a>
+          <a href="#dining" class="mobile-nav-link">Spaces</a>
+          <a href="#drinks" class="mobile-nav-link">Cocktails</a>
+          <a href="#menu-book" class="mobile-nav-link">Menu</a>
+          <a href="#nights" class="mobile-nav-link">Nights</a>
+          <a href="#booking" class="mobile-nav-link mobile-nav-cta">Reserve a Table</a>
+        </nav>
+        <div class="mobile-drawer-meta">
+          <p>Tue–Thu: 5:00 PM – 11:00 PM</p>
+          <p>Fri–Sat: 5:00 PM – 1:00 AM</p>
+          <p>123 Nightfall Avenue, Metropolis</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. Hero Rotating Dinner Table -->
+    <section id="hero-table" class="hero-section" aria-labelledby="hero-heading">
+      <canvas id="hero-embers" class="hero-embers" aria-hidden="true"></canvas>
+
+      <div class="hero-top-bar">
+        <div class="hero-status-pill" id="hero-status-pill" role="status" aria-live="polite">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span class="status-text">Tue–Thu 5 PM – 11 PM · Fri–Sat Till 1 AM</span>
+        </div>
+      </div>
+
+      <div class="hero-heading-wrap">
+        <p class="hero-eyebrow">Contemporary Fine Dining &amp; Artisanal Mixology</p>
+        <h1 id="hero-heading" class="hero-title">Taste the Motion. <span class="hero-title-accent">Feel the Night.</span></h1>
+        <p class="hero-subtitle">An immersive dining experience where culinary artistry meets atmospheric elegance</p>
+      </div>
+
+      <div class="hero-stage-layout">
+        <div class="hero-table-stage" id="hero-table-stage">
+          <div class="hero-linen-surface" aria-hidden="true"></div>
+          <div class="hero-garnishes" id="hero-garnishes" aria-hidden="true"></div>
+          <div class="hero-ring" id="hero-ring" role="region" aria-label="Rotating signature dishes table">
+            <figure class="hero-plate is-active" data-index="0">
+              <img src="assets/full/seared-scallops.webp" alt="Seared Scallops plated on warm stoneware" width="520" height="520" decoding="async" fetchpriority="high">
+            </figure>
+          </div>
+
+          <button type="button" class="hero-arrow hero-arrow-prev" id="hero-prev" aria-label="Previous signature dish">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M15 18l-6-6 6-6" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <button type="button" class="hero-arrow hero-arrow-next" id="hero-next" aria-label="Next signature dish">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+
+          <button type="button" class="hero-zoom-close" id="hero-zoom-close" aria-label="Close dish detail view" hidden>&times;</button>
+        </div>
+
+        <article class="hero-dish-info" id="hero-dish-info" aria-live="polite">
+          <div class="hero-dish-meta">
+            <span class="dish-course" id="hero-dish-course">Appetizer</span>
+            <span class="diet-badge diet-nonveg" id="hero-dish-badge" aria-label="Non-Vegetarian">Non-Veg</span>
+          </div>
+          <h2 class="hero-dish-title" id="hero-dish-title">Seared Scallops</h2>
+          <p class="hero-dish-price" id="hero-dish-price">₹2,250</p>
+          <p class="hero-dish-desc" id="hero-dish-desc">Pan-seared scallops with truffle beurre blanc, microgreens.</p>
+          <div class="hero-dish-actions">
+            <button type="button" class="btn-primary hero-zoom-btn" id="hero-zoom-btn" aria-expanded="false">View the dish</button>
+            <a href="#build-table" class="btn-ghost">Set Your Table</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 2. Interactive Course & Table Builder -->
+    <section id="build-table" class="builder-section" aria-labelledby="builder-heading">
+      <div class="section-container">
+        <header class="section-header">
+          <p class="section-eyebrow">Curate Your Evening</p>
+          <h2 id="builder-heading" class="section-title">Set Your Table</h2>
+          <p class="section-subtitle">Compose courses, mixology pours, and cellar flights onto your virtual table before carrying them straight to your reservation.</p>
+        </header>
+
+        <div class="builder-layout">
+          <div class="builder-canvas-col">
+            <div class="builder-table-visual" id="builder-table-visual" aria-label="Interactive round table dish preview">
+              <div class="builder-linen" aria-hidden="true"></div>
+              <div class="builder-plates" id="builder-plates"></div>
+              <p class="builder-empty-hint" id="builder-empty-hint">Select plates &amp; cocktails on the right to dress your table</p>
+            </div>
+          </div>
+
+          <div class="builder-controls-col">
+            <div class="builder-tabs" id="builder-tabs" role="tablist" aria-label="Menu course categories"></div>
+            <div class="builder-list" id="builder-list" role="tabpanel" aria-live="polite"></div>
+
+            <aside class="builder-ticket" id="builder-ticket" aria-label="Your Table selection ticket">
+              <div class="builder-ticket-head">
+                <div>
+                  <span class="ticket-kicker">Pre-Order Draft</span>
+                  <h3>Your Table</h3>
+                </div>
+                <span class="builder-count" id="builder-count">0 items</span>
+              </div>
+
+              <ul class="builder-items" id="builder-items">
+                <li class="builder-items-empty">No dishes selected yet.</li>
+              </ul>
+
+              <div class="builder-total-row">
+                <span>Estimated Table Total</span>
+                <strong id="builder-total">₹0</strong>
+              </div>
+
+              <div class="builder-ticket-actions">
+                <button type="button" class="btn-primary" id="builder-book-btn">Reserve with This Table</button>
+                <button type="button" class="btn-whatsapp" id="builder-wa-btn">Send via WhatsApp</button>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Kitchen Showcase & Curated Combos -->
+    <section id="kitchen" class="kitchen-section" aria-labelledby="kitchen-heading">
+      <div class="kitchen-showcase">
+        <video id="kitchen-video" class="lazy-video" muted loop playsinline preload="none" poster="assets/full/crafted-kitchen.webp" aria-label="Inside the Nocturne culinary pass"></video>
+        <div class="kitchen-scrim" aria-hidden="true"></div>
+        <div class="kitchen-overlay">
+          <p class="section-eyebrow">Inside the Nocturne Pass</p>
+          <h2 id="kitchen-heading" class="kitchen-headline">Crafted with Precision</h2>
+          <p class="kitchen-subheadline">Open-flame searing, botanical infusions, and plated elegance until 1 AM on weekends.</p>
+          <a href="#menu-book" class="btn-primary kitchen-cta">See the menu</a>
+        </div>
+      </div>
+
+      <div class="section-container kitchen-combos-wrap">
+        <div class="combos-header">
+          <p class="section-eyebrow">Chef &amp; Sommelier Pairings</p>
+          <h3 class="combos-title">Curated Evening Combinations</h3>
+        </div>
+        <div class="kitchen-combos" id="kitchen-combos"></div>
+      </div>
+    </section>
+
+    <!-- 4. Dining Spaces (Expandable Strips) -->
+    <section id="dining" class="dining-section" aria-labelledby="dining-heading">
+      <div class="section-container">
+        <header class="section-header">
+          <p class="section-eyebrow">Architectural Atmosphere</p>
+          <h2 id="dining-heading" class="section-title">Spaces Shaped by Candlelight</h2>
+          <p class="section-subtitle">From the illuminated onyx mixology bar to the glass-enclosed Sommelier Cellar, explore each sanctuary at NOCTURNE.</p>
+        </header>
+
+        <div class="dining-strips" id="dining-strips" role="list"></div>
+      </div>
+    </section>
+
+    <!-- 5. Pinned Horizontal Drinks Reel & Wavy Jelly Ribbon -->
+    <section id="drinks" class="drinks-section" aria-labelledby="drinks-heading">
+      <h2 id="drinks-heading" class="sr-only">Artisanal Mixology &amp; Sommelier Reel</h2>
+      <div class="drinks-pin-wrap" id="drinks-pin-wrap">
+        <div class="drinks-header">
+          <p class="section-eyebrow">Nocturne Mixology</p>
+          <div class="drinks-typewriter" id="drinks-typewriter" aria-live="polite">Atmospheric. Artisanal. Unforgettable.</div>
+        </div>
+
+        <div class="jelly-ribbon-wrap" aria-hidden="true">
+          <svg id="jelly-ribbon-svg" class="jelly-ribbon-svg" viewBox="0 0 1440 160" preserveAspectRatio="none">
+            <defs>
+              <path id="jelly-path" d="M-40,80 Q360,30 720,80 T1480,80" />
+            </defs>
+            <path class="jelly-ribbon-stroke" d="M-40,80 Q360,30 720,80 T1480,80" />
+            <text class="jelly-ribbon-text">
+              <textPath id="jelly-text-path" href="#jelly-path" startOffset="0%">NOCTURNE MIXOLOGY · MIDNIGHT MANHATTAN · GOLDEN HOUR · CRIMSON SMOKE · ROYAL BOTANICAL ELIXIR · </textPath>
+            </text>
+          </svg>
+        </div>
+
+        <div class="drinks-viewport">
+          <div class="drinks-track" id="drinks-track" role="list" aria-label="Signature cocktails and cellar flights"></div>
+        </div>
+
+        <div class="drinks-progress-bar-wrap">
+          <div class="drinks-progress-track" aria-hidden="true">
+            <div class="drinks-progress-fill" id="drinks-progress-fill"></div>
+          </div>
+          <div class="drinks-counter" id="drinks-counter">01 / 08</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Offers & Tasting Privileges Carousel -->
+    <section id="offers" class="offers-section" aria-labelledby="offers-heading">
+      <div class="section-container">
+        <header class="section-header">
+          <p class="section-eyebrow">Seasonal Invitations</p>
+          <h2 id="offers-heading" class="section-title">Privileges of the Night</h2>
+          <p class="section-subtitle">Limited-seating tasting tables, golden hour pours, and private cellar flights.</p>
+        </header>
+
+        <div class="offers-carousel" role="region" aria-roledescription="carousel" aria-label="Curated evening offers">
+          <div class="offers-viewport">
+            <div class="offers-track" id="offers-track"></div>
+          </div>
+
+          <div class="offers-controls">
+            <button type="button" class="carousel-btn" id="offers-prev" aria-label="Previous offer">
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 18l-6-6 6-6" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="offers-dots" id="offers-dots" role="tablist" aria-label="Select offer slide"></div>
+            <button type="button" class="carousel-btn" id="offers-next" aria-label="Next offer">
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Scroll-Driven 3D Menu Book -->
+    <section id="menu-book" class="menu-book-section" aria-labelledby="menu-book-heading">
+      <div class="section-container">
+        <header class="section-header">
+          <p class="section-eyebrow">Complete Evening Folio</p>
+          <h2 id="menu-book-heading" class="section-title">The Nocturne Menu Book</h2>
+          <p class="section-subtitle">Turn through all five chapters — from delicate starters and open-hearth mains to reserve spirits and patisserie.</p>
+        </header>
+      </div>
+
+      <div class="book-pin-wrap" id="book-pin-wrap">
+        <div class="book-stage" id="book-stage">
+          <div class="book-3d" id="book-3d" role="region" aria-label="Interactive 3D Nocturne Menu Book">
+            <div class="book-cover book-cover-front" aria-hidden="true">
+              <div class="book-cover-emboss">
+                <span class="book-cover-monogram">N</span>
+                <span class="book-cover-title">NOCTURNE</span>
+                <span class="book-cover-sub">EVENING FOLIO</span>
+              </div>
+            </div>
+            <div class="book-spine" aria-hidden="true"></div>
+            <div class="book-leaves" id="book-leaves"></div>
+            <div class="book-cover book-cover-back" aria-hidden="true"></div>
+          </div>
+
+          <nav class="book-chapters" id="book-chapters" aria-label="Menu book chapter shortcuts"></nav>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Dual-Station Split-Frame Wipe -->
+    <section id="stations" class="stations-section" aria-labelledby="stations-heading">
+      <div class="stations-bg-marquee" aria-hidden="true">
+        <div class="stations-bg-track">
+          <span>OPEN HEARTH · MIXOLOGY BAR · SOMMELIER CELLAR · CHEF'S PASS · </span>
+          <span>OPEN HEARTH · MIXOLOGY BAR · SOMMELIER CELLAR · CHEF'S PASS · </span>
+        </div>
+      </div>
+
+      <div class="section-container">
+        <header class="section-header">
+          <p class="section-eyebrow">Dual Craftsmanship</p>
+          <h2 id="stations-heading" class="section-title">The Open Hearth &amp; The Mixology Bar</h2>
+          <p class="section-subtitle">Drag the gold divider to compare culinary fire and liquid alchemy side by side.</p>
+        </header>
+
+        <div class="station-wipe" id="station-wipe">
+          <div class="station-pane station-left" id="station-left">
+            <img src="assets/full/haute-cuisine.webp" alt="The Open Hearth plating at NOCTURNE" loading="lazy" decoding="async">
+            <div class="station-caption station-caption-left">
+              <span class="station-label">The Open Hearth</span>
+              <p>Cast-iron dry-aged ribeye, miso sea bass, and truffle beurre blanc.</p>
+            </div>
+          </div>
+
+          <div class="station-pane station-right" id="station-right">
+            <img src="assets/full/golden-hour.webp" alt="The Mixology Bar cocktails at NOCTURNE" loading="lazy" decoding="async">
+            <div class="station-caption station-caption-right">
+              <span class="station-label">The Mixology Bar</span>
+              <p>Saffron infusions, smoked mezcal, and 24k gold leaf garnishes till 1 AM.</p>
+            </div>
+          </div>
+
+          <div class="station-divider" id="station-divider">
+            <button type="button" class="station-handle" id="station-handle" role="slider" aria-label="Adjust split comparison between Open Hearth and Mixology Bar" aria-valuemin="10" aria-valuemax="90" aria-valuenow="50">
+              <span aria-hidden="true">&#8596;</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="station-footer">
+          <article class="station-preview" id="station-preview" aria-live="polite">
+            <img src="assets/thumb/grand-dining-hall.webp" alt="Grand Dining Hall seating preview" width="112" height="84" loading="lazy">
+            <div class="station-preview-copy">
+              <span class="station-preview-kicker">Featured Seating</span>
+              <h3>Grand Dining Hall</h3>
+              <p>2–8 Guests · Smart Elegant · Candlelit Tables</p>
+            </div>
+          </article>
+          <a href="#booking" class="btn-primary station-cta">Book a reservation</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Every Night Has a Mood -->
+    <section id="nights" class="nights-section" aria-labelledby="nights-heading">
+      <div class="nights-card-shell">
+        <div class="nights-header">
+          <div>
+            <p class="section-eyebrow">Weekly Rhythm &amp; Atmosphere</p>
+            <h2 id="nights-heading" class="section-title">Every Night Has a Mood</h2>
+          </div>
+          <button type="button" class="nights-toggle" id="nights-toggle" aria-pressed="false" aria-label="Pause evening moods marquee">Pause Motion</button>
+        </div>
+
+        <div class="nights-marquee" id="nights-marquee">
+          <div class="nights-track" id="nights-track"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. One-Screen Reservation & Pre-Order Concierge -->
+    <section id="booking" class="booking-section" aria-labelledby="booking-heading">
+      <div class="section-container">
+        <div class="booking-shell">
+          <!-- Desktop Rotating Venue Panel & Mobile Compact Banner -->
+          <aside class="booking-venue-panel" id="booking-venue-panel" aria-label="NOCTURNE venue details and opening hours">
+            <div class="booking-mobile-banner">
+              <img src="assets/full/grand-dining-hall.webp" alt="NOCTURNE Grand Dining Hall" loading="lazy" decoding="async">
+              <div class="booking-mobile-banner-text">
+                <span class="brand-wordmark">NOCTURNE</span>
+                <p>Tue–Thu 5 PM–11 PM · Fri–Sat 5 PM–1 AM</p>
+              </div>
+            </div>
+
+            <div class="booking-venue-slides" id="booking-venue-slides">
+              <figure class="venue-slide is-active">
+                <img src="assets/full/grand-dining-hall.webp" alt="Grand Dining Hall at NOCTURNE" loading="lazy" decoding="async">
+              </figure>
+            </div>
+
+            <div class="booking-venue-meta">
+              <p class="venue-eyebrow">NOCTURNE Concierge</p>
+              <h3>123 Nightfall Avenue</h3>
+              <p class="venue-address">Downtown District, Metropolis, ST 12345</p>
+              <dl class="venue-hours-list">
+                <div><dt>Tue – Thu</dt><dd>5:00 PM – 11:00 PM</dd></div>
+                <div><dt>Fri – Sat</dt><dd>5:00 PM – 1:00 AM</dd></div>
+                <div><dt>Sun – Mon</dt><dd>Closed</dd></div>
+                <div><dt>Dress Code</dt><dd>Smart Elegant</dd></div>
+              </dl>
+            </div>
+          </aside>
+
+          <!-- Interactive Booking Form & Live Ticket -->
+          <div class="booking-form-panel">
+            <header class="booking-panel-header">
+              <p class="section-eyebrow">Table Concierge</p>
+              <h2 id="booking-heading" class="section-title">Reserve Your Evening</h2>
+            </header>
+
+            <div class="booking-preorder-banner" id="booking-preorder-banner" hidden aria-live="polite"></div>
+
+            <form id="booking-form" class="booking-form" novalidate>
+              <fieldset class="booking-field">
+                <legend>1. Choose Evening</legend>
+                <div class="booking-dates" id="booking-dates" role="radiogroup" aria-label="Select reservation date"></div>
+              </fieldset>
+
+              <fieldset class="booking-field">
+                <legend>2. Choose Seating Time</legend>
+                <div class="booking-times" id="booking-times" role="radiogroup" aria-label="Select reservation time"></div>
+              </fieldset>
+
+              <fieldset class="booking-field">
+                <legend>3. Choose Seating Zone</legend>
+                <div class="booking-zones" id="booking-zones" role="radiogroup" aria-label="Select preferred seating zone"></div>
+              </fieldset>
+
+              <div class="booking-details-grid">
+                <div class="booking-field">
+                  <span class="field-label" id="guests-label">4. Guests (1–8)</span>
+                  <div class="guest-stepper" role="group" aria-labelledby="guests-label">
+                    <button type="button" class="stepper-btn" id="guests-dec" aria-label="Decrease guest count">&minus;</button>
+                    <span class="stepper-val" id="guests-val" aria-live="polite">2</span>
+                    <button type="button" class="stepper-btn" id="guests-inc" aria-label="Increase guest count">+</button>
+                  </div>
+                </div>
+
+                <div class="booking-field">
+                  <label class="field-label" for="guest-name">Guest Name</label>
+                  <input type="text" id="guest-name" name="guestName" autocomplete="name" placeholder="e.g. Aarav Mehta" required>
+                </div>
+
+                <div class="booking-field">
+                  <label class="field-label" for="guest-phone">Phone / WhatsApp</label>
+                  <input type="tel" id="guest-phone" name="guestPhone" autocomplete="tel" placeholder="+1 (555) 000-0000" required>
+                </div>
+              </div>
+
+              <aside class="booking-ticket" id="booking-ticket" aria-live="polite" aria-label="Live reservation ticket">
+                <div class="ticket-header">
+                  <div>
+                    <span class="ticket-brand">NOCTURNE · TABLE PASS</span>
+                    <h3>Reservation Summary</h3>
+                  </div>
+                  <span class="ticket-stamp" id="ticket-stamp">Requested</span>
+                </div>
+                <dl class="ticket-grid" id="ticket-details">
+                  <div><dt>Evening</dt><dd id="ticket-date">Select a date</dd></div>
+                  <div><dt>Time</dt><dd id="ticket-time">7:30 PM</dd></div>
+                  <div><dt>Space</dt><dd id="ticket-zone">Grand Dining Hall</dd></div>
+                  <div><dt>Party</dt><dd id="ticket-guests">2 Guests</dd></div>
+                  <div><dt>Guest</dt><dd id="ticket-guest">—</dd></div>
+                  <div><dt>Pre-Order</dt><dd id="ticket-preorder">None</dd></div>
+                </dl>
+              </aside>
+
+              <div class="booking-actions">
+                <button type="submit" class="btn-primary" id="booking-submit">Confirm Reservation Request</button>
+                <a class="btn-whatsapp" id="booking-wa-btn" href="#booking" target="_blank" rel="noopener noreferrer">Confirm via WhatsApp</a>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="site-footer">
+    <div class="section-container footer-grid">
+      <div class="footer-brand-col">
+        <a href="#hero-table" class="brand-logo" aria-label="NOCTURNE Bar &amp; Restaurant">
+          <span class="brand-wordmark">NOCTURNE</span>
+          <span class="brand-subtitle">BAR &amp; RESTAURANT</span>
+        </a>
+        <p class="footer-tagline">Where culinary excellence meets atmospheric elegance. Experience luxury dining in the heart of the city.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Hours</h4>
+        <ul class="footer-list">
+          <li>Tue–Thu: 5:00 PM – 11:00 PM</li>
+          <li>Fri–Sat: 5:00 PM – 1:00 AM</li>
+          <li>Sun–Mon: Closed</li>
+          <li>Dress Code: Smart Elegant</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Location &amp; Contact</h4>
+        <ul class="footer-list">
+          <li>123 Nightfall Avenue</li>
+          <li>Downtown District, Metropolis, ST 12345</li>
+          <li><a href="tel:+15551234567">+1 (555) 123-4567</a></li>
+          <li><a href="mailto:reservations@nocturne.com">reservations@nocturne.com</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul class="footer-list">
+          <li><a href="#hero-table">Signature Table</a></li>
+          <li><a href="#build-table">Set Your Table</a></li>
+          <li><a href="#drinks">Artisanal Mixology</a></li>
+          <li><a href="#booking">Reservations</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section-container footer-bottom">
+      <p>&copy; 2026 Nocturne Bar &amp; Restaurant. All rights reserved.</p>
+      <div class="footer-socials" aria-label="Social media">
+        <a href="#" aria-label="NOCTURNE on Instagram">Instagram</a>
+        <a href="#" aria-label="NOCTURNE on Facebook">Facebook</a>
+        <a href="#" aria-label="NOCTURNE on X">Twitter</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
